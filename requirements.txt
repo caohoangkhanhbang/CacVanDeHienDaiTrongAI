@@ -1,0 +1,16 @@
+numpy
+tqdm
+networkx
+datasets
+transformers
+safetensors
+wandb
+torch
+torchvision
+torchaudio
+torch-scatter
+pyarrow
+
+# Notes:
+# - Install `torch-scatter` with a wheel matching your PyTorch+CUDA version (see https://pytorch-geometric.com/whl/).
+# - If using GPU, install the CUDA-enabled `torch` from https://pytorch.org.
